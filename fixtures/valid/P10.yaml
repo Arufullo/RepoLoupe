@@ -1,0 +1,7 @@
+name: Contoh lokal
+permissions: {}
+jobs:
+  cek:
+    permissions: write-all
+  tinjau:
+    permissions: write-all

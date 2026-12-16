@@ -1,0 +1,21 @@
+id,file,label,kelompok,alasan
+P01,fixtures/valid/P01.yml,1,workflow,Nilai langsung pada akar.
+P02,fixtures/valid/P02.yaml,1,job,Deklarasi hanya di job cek.
+P03,fixtures/valid/P03.yml,1,kutip,Kutip tunggal tidak mengubah nilai.
+P04,fixtures/valid/P04.yaml,1,kutip,Kutip ganda pada nilai di job.
+P05,fixtures/valid/P05.yml,1,spasi,Spasi tambahan dan komentar akhir.
+P06,fixtures/valid/P06.yaml,1,flow,Mapping ringkas tetap mendefinisikan izin job.
+P07,fixtures/valid/P07.yml,1,kunci,Kunci dengan kutip mempertahankan nama.
+P08,fixtures/valid/P08.yaml,1,baris,Skalar ditulis di baris berikutnya.
+P09,fixtures/valid/P09.yml,1,override,Deklarasi pada akar tetap ada saat job membatasi izin.
+P10,fixtures/valid/P10.yaml,1,ganda,Dua deklarasi di job berbeda menghasilkan satu label.
+N01,fixtures/valid/N01.yml,0,baca,Hak baca global.
+N02,fixtures/valid/N02.yaml,0,terbatas,Job hanya meminta baca konten.
+N03,fixtures/valid/N03.yml,0,absen,Tidak ada deklarasi izin.
+N04,fixtures/valid/N04.yaml,0,kosong,Mapping kosong pada akar.
+N05,fixtures/valid/N05.yml,0,komentar,Seluruh deklarasi semu adalah komentar.
+N06,fixtures/valid/N06.yaml,0,string,Teks berada dalam nilai run-name.
+N07,fixtures/valid/N07.yml,0,blok,Baris mirip izin berada di dalam skalar literal.
+N08,fixtures/valid/N08.yaml,0,lokasi,"Nama variabel di env, bukan izin job."
+N09,fixtures/valid/N09.yml,0,terbatas,Izin tulis satu cakupan berada di luar RL001.
+N10,fixtures/valid/N10.yaml,0,komentar,Izin baca dengan komentar berisi frasa sasaran.

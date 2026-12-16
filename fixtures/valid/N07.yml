@@ -1,0 +1,4 @@
+name: Contoh lokal
+env:
+  CATATAN: |
+    permissions: write-all
